@@ -1,0 +1,97 @@
+[
+  {
+    "path": ".github/workflows/verify.yml",
+    "sha256": "3464ac5479ea6c865780a691975485cd0e26cd7591f9b784a1bdee67e8902496",
+    "bytes": 1323
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "1068cb10dee635299a340fa81403448be47293fffce8b64bcff22508946c91bd",
+    "bytes": 64
+  },
+  {
+    "path": ".pytest_cache/.gitignore",
+    "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd",
+    "bytes": 37
+  },
+  {
+    "path": ".pytest_cache/CACHEDIR.TAG",
+    "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4",
+    "bytes": 191
+  },
+  {
+    "path": ".pytest_cache/README.md",
+    "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad",
+    "bytes": 302
+  },
+  {
+    "path": ".pytest_cache/v/cache/nodeids",
+    "sha256": "11f8fb50cdfe94b110e034d9ff5a3f2703598ea38af4015e3e05fcb594a06cf1",
+    "bytes": 134
+  },
+  {
+    "path": "BUILD_TESTS.txt",
+    "sha256": "67e6aa55935840168f473160bc87e43af1332c8e5043943fff90df2c05068717",
+    "bytes": 1240
+  },
+  {
+    "path": "README.md",
+    "sha256": "3f2add5aa1306baa8872f19e282367b1048cb43773516adba788ac2037115112",
+    "bytes": 3005
+  },
+  {
+    "path": "__pycache__/verify_gate.cpython-313.pyc",
+    "sha256": "edf23ec651a37d9d90c85951ba33ff01b2685660a537f24f8be8b1523796f7b4",
+    "bytes": 7496
+  },
+  {
+    "path": "harness_c10_zero_ram.py",
+    "sha256": "8762b904dda2ac326811f800abc611dcb8e1508c15a7a2d4b20852f3d3104439",
+    "bytes": 3086
+  },
+  {
+    "path": "harness_c4_ctx.py",
+    "sha256": "b62e209c5db8d659455a80f60a7de98df63d3f0d5f4ea2007bcf14c9186583d5",
+    "bytes": 1405
+  },
+  {
+    "path": "harness_c5_swe.py",
+    "sha256": "703aea920dc0353898091607d1d8892a9b94f4efe9130fca36aa1deac4fc4a2a",
+    "bytes": 3931
+  },
+  {
+    "path": "harness_c8_qubits.py",
+    "sha256": "d4d2ff12e9893b76d508cddd2ef14750bab86447beefb5b7ffd462bfb43aeea6",
+    "bytes": 1240
+  },
+  {
+    "path": "harness_c9_softnet.py",
+    "sha256": "13dbf6851745b22c8544ab3b0eec310be22ef1303dc6d9d8f2209d0a96ea339d",
+    "bytes": 1798
+  },
+  {
+    "path": "pyproject.toml",
+    "sha256": "e25bc36d70963d9c3902d64dc57a0568c0b7f652c21f70f0db7e4bbc513d219b",
+    "bytes": 392
+  },
+  {
+    "path": "run_all.py",
+    "sha256": "3cc12190cf6fc0579e752ab4d47df6f6346f4dfe23e5fa137dfdce1ecbbab49c",
+    "bytes": 2870
+  },
+  {
+    "path": "tests/__pycache__/test_gate.cpython-313-pytest-9.0.2.pyc",
+    "sha256": "5b3977c69f982e3a671683d6ca60794bbbd5513ed36427326202739fda4bf4f7",
+    "bytes": 5225
+  },
+  {
+    "path": "tests/test_gate.py",
+    "sha256": "8cab0f51586ce5dcfcb19ef018fe9dc2b5b3b8001d9f7ceca33bd04a05b2204e",
+    "bytes": 699
+  },
+  {
+    "path": "verify_gate.py",
+    "sha256": "2cf2a72a436f91fc04452d2ca45cf07ec9cca0f8943c231d4176187978cb4d90",
+    "bytes": 3808
+  }
+]
